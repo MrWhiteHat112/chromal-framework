@@ -1,0 +1,11 @@
+xgboost
+scikit-learn
+botorch
+pymatgen
+matminer
+pydantic
+pandas
+numpy
+torch
+gpytorch
+matplotlib

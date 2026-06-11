@@ -1,0 +1,47 @@
+List of 6 High-Quality Research Papers on the Cr-Ni-Fe-Al Superalloy System
+
+1. Title: Chromium-based bcc-superalloys strengthened by iron supplements
+   Authors: M.C. Moody, M.C. Galetz, and A.J. Knowles
+   Journal: Acta Materialia (Vol. 257, 119183)
+   Year: 2023
+   Link: https://doi.org/10.1016/j.actamat.2023.119183
+   Summary: This breakthrough paper demonstrates how iron (Fe) additions solve the solubility challenges in the Cr-Ni-Al system. By increasing the solubility of Ni and Al in the Cr matrix, the researchers achieved a high volume fraction of coherent B2-NiAl precipitates, leading to ultra-low coarsening rates at 1000°C and superior high-temperature strength.
+
+2. Title: Chromium-based Alloys Strengthened by Ordered Phase Precipitation for Gas Turbine Applications
+   Authors: D. Locq, P. Caron, C. Ramusat, and R. Mévrel
+   Journal: Advanced Materials Research (Vol. 278, pp. 569-574)
+   Year: 2011
+   Link: https://doi.org/10.4028/www.scientific.net/AMR.278.569
+   Summary: An influential study exploring the use of coherent beta-NiAl or beta'-NiAlTi phases in a chromium matrix for turbine blades. It provides a foundational analysis of the microstructural evolution and the inherent challenges of room-temperature brittleness in Cr-based systems.
+
+3. Title: Ferritic Fe–Al–Ni–Cr alloys with coherent precipitates for high-temperature applications
+   Authors: C. Stallybrass and G. Sauthoff
+   Journal: Materials Science and Engineering: A (Vol. 387-389, pp. 385-390)
+   Year: 2004
+   Link: https://doi.org/10.1016/j.msea.2004.01.108
+   Summary: A highly cited foundational work that established the concept of strengthening a ferritic (BCC) matrix with coherent B2-(Ni,Fe)Al precipitates. This research laid the groundwork for modern Cr-based superalloys by mimicking the gamma/gamma' structure of nickel-based superalloys in a BCC system.
+
+4. Title: A Comparison Between Cr- and Fe-Based Superalloys Strengthened by Hierarchically Structured Precipitates
+   Authors: Steffen Neumeier, Jan Vollhüter, and Mathias Göken
+   Source: Superalloys 2024: Proceedings of the 15th International Symposium on Superalloys
+   Year: 2024
+   Link: https://doi.org/10.1080/21663831.2026.2615168
+   Summary: This paper provides a direct comparison between Cr-based and Fe-based superalloy systems. It investigates the addition of Titanium (Ti) to form hierarchical B2 and L21 (Heusler) phases, which significantly enhances creep resistance and thermal stability.
+
+5. Title: Development and characterization of novel Cr-NiAl-Fe alloys for high-temperature heat exchangers
+   Authors: D. Benitez, J. Vollhüter, S. Neumeier, et al.
+   Source: DLR (German Aerospace Center) / COMPASsCO2 Project
+   Year: 2024
+   Link: https://link.springer.com/article/10.1557/s43577-026-00877-z
+   Summary: Part of the H2020 COMPASsCO2 project, this research focuses on optimizing Cr-NiAl-Fe alloys for next-generation solar power plants. It details the stabilization of nanoscale NiAl precipitates using Fe and evaluates their performance in high-temperature creep environments.
+
+6. Title: The Strengthening Effect of (Ni,Fe)Al Precipitates on Ferritic FeNiAlCr Alloys
+   Authors: C. Stallybrass, A. Schneider, and G. Sauthoff
+   Journal: Intermetallics (Vol. 13, pp. 1263-1268)
+   Year: 2005
+   Link: https://doi.org/10.1016/j.intermet.2004.07.048
+   Summary: This paper dives deep into the thermodynamics and mechanical properties of the (Ni,Fe)Al strengthening phase. It explains the critical role of chemical composition in maintaining precipitate coherency and controlling the lattice misfit, which is essential for high-temperature durability.
+
+7. Title: Computational studies on BCC superalloys
+Link: https://www.sciencedirect.com/science/article/pii/S1359646225002672#sec0002
+Comments: Check how B2 phases in NiTi shape Memory Alloys are designed to possibly find ductile methods for BCC superalloys
